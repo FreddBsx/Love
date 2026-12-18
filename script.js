@@ -31,7 +31,7 @@ function resetNoButtonPosition() {
 }
 
 yesBtn.addEventListener("click", () => {
-    question.textContent = "Yay! I love you too!";
+    question.textContent = "Yeah! I love you too!";
     gif.src = "https://raw.githubusercontent.com/DzarelDeveloper/img/main/gif.webp";
 });
 
