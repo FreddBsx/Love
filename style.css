@@ -1,0 +1,103 @@
+:root {
+    color-scheme: light;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #282326;
+    background: #fff7f8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    min-height: 100svh;
+    margin: 0;
+    padding: 1rem;
+    background: #fff7f8;
+}
+
+.wrapper {
+    width: min(100%, 34rem);
+    text-align: center;
+}
+
+.question {
+    margin: 0 0 1rem;
+    color: #b42336;
+    font-size: clamp(1.5rem, 5vw, 2rem);
+}
+
+.gif {
+    display: block;
+    width: min(100%, 24rem);
+    height: auto;
+    max-height: 55svh;
+    margin: 0 auto 1.5rem;
+    object-fit: contain;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    min-height: 3rem;
+}
+
+button {
+    flex: 0 1 7.5rem;
+    min-width: 7rem;
+    min-height: 3rem;
+    padding: 0.65rem 1rem;
+    border: 2px solid #b42336;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgb(40 35 38 / 20%);
+    transition: transform 150ms ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+}
+
+button:focus-visible {
+    outline: 3px solid #282326;
+    outline-offset: 3px;
+}
+
+.yes-btn {
+    color: #fff;
+    background: #b42336;
+}
+
+.no-btn {
+    color: #b42336;
+    background: #fff;
+}
+
+.no-btn.is-dodging {
+    position: fixed;
+    z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    button {
+        transition: none;
+    }
+}
+@media (max-width: 360px) {
+    .btn-group {
+        gap: 0.75rem;
+    }
+
+    button {
+        flex-basis: 7.25rem;
+        min-width: 6.75rem;
+        padding-inline: 0.75rem;
+    }
+}
